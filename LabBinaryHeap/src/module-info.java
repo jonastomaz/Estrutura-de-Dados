@@ -1,0 +1,9 @@
+/**
+ * 
+ */
+/**
+ * 
+ */
+module LabBinaryHeap {
+	requires junit;
+}
